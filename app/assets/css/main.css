@@ -1,0 +1,24 @@
+:root {
+  --v-font-body: "Oxanium", sans-serif;
+  --color-primary: #ff6b6b;
+  --color-secondary: #4ecdc4;
+  --color-default: #191a19;
+  --bg-button: #00ffc2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: var(--v-font-body);
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variant: normal;
+  font-size: 1.6rem;
+}
